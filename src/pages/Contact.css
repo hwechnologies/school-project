@@ -1,0 +1,138 @@
+/* 🔥 CONTAINER */
+.contact-container {
+  display: flex;
+  width: 100%;
+  margin: 0;
+  padding: 0;   /* ❗ remove side padding */
+}
+
+/* 🔥 IMAGE (KEEP SAME) */
+.contact-banner img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+}
+
+/* 🔥 LEFT SIDE */
+.contact-left {
+  flex: 1;                 /* ✅ instead of width */
+  padding: 60px;
+  background: #f5f5f5;
+  box-sizing: border-box;  /* ✅ important */
+}
+
+.contact-left h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.contact-left p {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.contact-info p {
+  margin: 15px 0;
+  font-size: 24px;
+}
+
+/* 🔥 RIGHT SIDE */
+.contact-right {
+  flex: 1;                 /* ✅ fills remaining space */
+  background: #12313f;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  box-sizing: border-box;  /* ✅ important */
+}
+
+/* FORM ROW */
+.form-row {
+  display: flex;
+  gap: 15px;
+}
+
+/* INPUTS */
+.contact-right input,
+.contact-right textarea {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  background: #ddd;
+  font-size: 14px;
+}
+
+.contact-right textarea {
+  height: 140px;
+}
+
+/* BUTTON */
+.contact-right button {
+  background: orange;
+  color: white;
+  padding: 15px;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-right button:hover {
+  background: #ff6600;
+}
+
+/* 🔥 MAP FULL WIDTH */
+.map-section {
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
+}
+
+.map-section iframe {
+  width: 100%;
+  height: 450px;
+  border: 0;
+  display: block;
+}
+
+@media (max-width: 768px) {
+
+  .courses {
+    display: block !important;
+    padding: 15px !important;
+  }
+
+  .courses-left {
+    width: 100% !important;
+    margin-bottom: 20px;
+  }
+  
+  
+  .courses-left img {
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  .courses-right {
+    display: block !important;   /* 🔥 FORCE REMOVE GRID */
+    width: 100% !important;
+  }
+
+  .course-card {
+    width: 100% !important;
+    margin-bottom: 15px;
+    padding: 15px;
+  }
+
+  .inner-card {
+    padding: 10px;
+  }
+
+  .course-card h2 {
+    font-size: 18px;
+  }
+
+  .course-card p {
+    font-size: 14px;
+  }
+}

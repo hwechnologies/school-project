@@ -1,0 +1,57 @@
+.topbar {
+  width: 100%;
+  background: white;
+  color: black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 60px;
+  border-bottom: 1px solid #ddd;
+  font-weight:700;
+  font-size: large;
+  width: 100%;
+  box-sizing: border-box; 
+}
+
+/* LEFT SIDE */
+.topbar-left span {
+  margin-right: 90px;
+}
+
+/* RIGHT SIDE (move slightly left) */
+.topbar-right {
+  margin-right: 379px; /* 👈 adjust this to move left/right */
+}
+
+/* REGISTER BUTTON STYLE */
+.register {
+  background-color: red;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Hover effect */
+.register:hover {
+  background-color: darkred;
+}
+
+@media (max-width: 768px) {
+  .topbar {
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+    text-align: center;
+  }
+
+  .topbar-left span {
+    margin-right: 10px;
+  }
+
+  .topbar-right {
+    margin-right: 0;
+  }
+}

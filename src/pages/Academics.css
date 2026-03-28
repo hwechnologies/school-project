@@ -1,0 +1,96 @@
+.academics-banner img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+}
+
+/* 🔥 GREEN BACKGROUND */
+.academics-courses {
+  background: linear-gradient(135deg, #ae0261, #888e8b);
+  padding: 70px 80px;
+
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+}
+
+/* 🔥 GLOWING CARDS */
+.card {
+  background: #8e036b;
+  padding: 40px;
+  border-radius: 25px;
+  text-align: center;
+  color: rgb(248, 248, 251);
+
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+  transition: all 0.4s ease;
+}
+
+/* ✨ HOVER EFFECT */
+.card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 0 25px rgb(255, 255, 255),
+              0 0 40px rgba(195, 193, 212, 0.6);
+}
+
+/* 🔥 CERTIFICATIONS */
+.certifications {
+  padding: 70px 80px;
+  background: #e7e5dc;
+}
+
+.cert-title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+/* CERT GRID */
+.cert-box {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.cert-item {
+  background: rgb(200, 200, 202);
+  padding: 25px;
+  border-radius: 15px;
+
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.cert-item:hover {
+  transform: translateY(-5px);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .academics-banner img {
+   width: 100%;
+    height: 180px;
+    object-fit: cover;
+  }
+
+  .academics-courses {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .card {
+    padding: 15px;
+  }
+
+  .certifications {
+    padding: 20px;
+  }
+
+  .cert-box {
+    grid-template-columns: 1fr;
+  }
+
+  .cert-title {
+    font-size: 22px;
+  }
+}

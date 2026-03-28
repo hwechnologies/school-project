@@ -1,0 +1,148 @@
+/* 🔥 NAVBAR MAIN */
+.navbar {
+  display: flex;
+  align-items: center; /* FIXED alignment */
+  justify-content: space-between;
+  background: linear-gradient(135deg, #62023a, #8b024f);
+  padding: 10px 20px;
+  width: 100%;
+  box-sizing: border-box;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  /* animation */
+  animation: slideDown 0.8s ease;
+  transition: all 0.4s ease;
+}
+
+/* 🔥 SCROLL EFFECT */
+.navbar.scrolled {
+  background: #99045d;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+  padding: 6px 20px;
+}
+
+/* 🔥 LOGO CONTAINER */
+.logo-container {
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+/* 🔥 LOGO */
+.logo {
+  height: 210px;
+  width: 330px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.logo:hover {
+  transform: scale(1.05) rotate(-2deg);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+/* 🔥 MENU */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  transition: all 0.4s ease;
+}
+
+/* 🔥 MENU LINKS */
+.navbar-right a {
+  text-decoration: none;
+  color: white;
+  font-size: 26px;
+  font-weight: 600;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+/* 🔥 UNDERLINE ANIMATION */
+.navbar-right a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 3px;
+  left: 0;
+  bottom: -5px;
+  background: #ffcc00;
+  transition: width 0.3s ease;
+}
+
+.navbar-right a:hover::after {
+  width: 100%;
+}
+
+/* 🔥 HOVER EFFECT */
+.navbar-right a:hover {
+  transform: translateY(-3px) scale(1.05);
+  color: #ffcc00;
+}
+
+/* 🔥 HAMBURGER */
+.hamburger {
+  display: none;
+  font-size: 28px;
+  color: white;
+  cursor: pointer;
+}
+
+/* 🔥 NAVBAR ANIMATION */
+@keyframes slideDown {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* 📱 MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+
+  .logo {
+    height: 70px;
+    width: 180px;
+    border-radius: 20px;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .navbar-right {
+    position: fixed;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(135deg, #62023a, #8b024f);
+    flex-direction: column;
+    display: none;
+    padding: 10px 0;
+    z-index: 9999;
+
+    /* animation */
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+
+  .navbar-right.active {
+    display: flex;
+    transform: translateY(0);
+    opacity: 1;
+  }
+
+  .navbar-right a {
+    padding: 12px;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    width: 100%;
+    text-align: center;
+  }
+}

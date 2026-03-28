@@ -1,0 +1,146 @@
+.vision-section {
+  width: 100%;
+  display: flex;
+  padding: 60px;
+  box-sizing: border-box;
+  position: relative;
+
+  /* 🔥 DIAGONAL BACKGROUND */
+  background: linear-gradient(
+    135deg,
+    #970457 40%,
+    #999997 40%
+  );
+}
+
+/* LEFT SIDE */
+.vision-left {
+  flex: 1;
+  padding-right: 30px;
+}
+
+.vision-title {
+  color: #f4f4f4;
+  font-size: 30px;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.vision-left p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #fcfcfc;
+}
+
+/* RIGHT SIDE */
+.vision-right {
+  flex: 1.2;
+  position: relative;
+  padding-left: 20px;
+}
+
+/* 🔹 TOP IMAGE (like your pic) */
+.vision-image {
+  position: absolute;
+  top: -40px;
+  right: 20px;
+  height:500px;
+  width:470px;
+}
+
+.vision-image img {
+  width: 450px;
+  border-radius: 30px;
+  border: 5px solid rgb(164, 50, 50);
+}
+
+/* FEATURES TITLE */
+.features-title {
+  margin-top: 100px;
+  font-size: 32px;
+  font-weight: 700;
+  color: rgb(248, 247, 255);
+}
+
+/* LIST */
+.vision-right ul {
+  margin-top: 15px;
+  padding-left: 20px;
+  color:white;
+}
+
+.vision-right li {
+  margin-bottom: 10px;
+  font-size: 18px;
+  color: #fbfbfb;
+  font-weight: 500;
+}
+.vision-bottom-image img {
+  width: 300px;
+  border-radius: 30px;
+}
+.slider {
+  margin-bottom: 0;
+}
+@media (max-width: 768px) {
+  .vision-section {
+    flex-direction: column;
+    padding: 20px;
+    overflow: hidden; /* 👈 removes right extra space */
+  }
+
+  /* LEFT */
+  .vision-left {
+    padding-right: 0;
+    text-align: center;
+  }
+
+  .vision-title {
+    font-size: 22px;
+  }
+
+  .vision-left p {
+    font-size: 14px;
+  }
+
+  /* RIGHT */
+  .vision-right {
+    padding-left: 0;
+    width: 100%;
+  }
+
+  /* 🔥 FIX FLOATING IMAGE */
+  .vision-image {
+    position: static;   /* 👈 remove absolute */
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+    height: auto;
+    width: auto;
+  }
+
+  .vision-image img {
+    width: 180px;
+    height: auto;
+  }
+
+  /* FEATURES */
+  .features-title {
+    font-size: 22px;
+    margin-top: 20px;
+    text-align: center;
+  }
+
+  .vision-right ul {
+    padding-left: 20px;
+  }
+
+  .vision-right li {
+    font-size: 14px;
+  }
+
+  /* BOTTOM IMAGE */
+  .vision-bottom-image img {
+    width: 100%;
+  }
+}

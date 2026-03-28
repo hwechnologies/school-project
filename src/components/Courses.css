@@ -1,0 +1,181 @@
+/* ================= MAIN CONTAINER ================= */
+.courses {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px;
+  gap: 30px;
+  background: #f9f9f9;
+}
+
+/* ================= LEFT SECTION ================= */
+.courses-left {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+/* LEFT CARD */
+.left-card {
+  width: 100%;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.left-card:hover {
+  transform: translateY(-8px);
+}
+
+/* ✅ LEFT IMAGE (FINAL FIX HERE) */
+.left-card img {
+  width: 100%;
+  max-width: 700px;
+  height: 800px;              /* 🔥 YOU CAN CHANGE THIS */
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* LEFT TEXT */
+.left-text {
+  margin-top: 15px;
+}
+
+.left-text h2 {
+  font-size: 30px;
+  color: #161516;
+  margin-bottom: 10px;
+}
+
+.left-text p {
+  font-size: 20px;
+  color: #555;
+  line-height: 1.5;
+  text-align: center;
+}
+
+/* ================= RIGHT GRID ================= */
+.courses-right {
+  flex: 2;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+/* ================= IMAGE CARD ================= */
+.image-card {
+  position: relative;
+  text-align: center;
+  transition: all 0.3s ease;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+/* IMAGE */
+.image-card img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 20px;
+  transition: 0.4s ease;
+}
+
+/* OVERLAY */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 300px;
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  opacity: 0;
+  transition: 0.3s ease;
+  padding: 15px;
+  text-align: center;
+}
+
+/* OVERLAY TEXT */
+.overlay h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.overlay p {
+  font-size: 14px;
+}
+
+/* HOVER EFFECT */
+.image-card:hover img {
+  transform: scale(1.08);
+}
+
+.image-card:hover .overlay {
+  opacity: 1;
+}
+
+/* TEXT BELOW IMAGE */
+.image-card p {
+  margin-top: 10px;
+  font-weight: 700;
+  color: #f8f4f4;
+  font-size: 18px;
+}
+.image-card h1 {
+  margin-top: 10px;
+  font-weight: 700;
+  color: #100f0f;
+  font-size: 20px;
+}
+
+/* ================= TABLET ================= */
+@media (max-width: 992px) {
+  .courses {
+    flex-direction: column;
+    padding: 40px;
+  }
+
+  .courses-right {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .courses-left {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 576px) {
+  .courses {
+    padding: 20px;
+  }
+
+  .courses-right {
+    grid-template-columns: 1fr;
+  }
+
+  /* ✅ FIX MOBILE IMAGE */
+  .left-card img {
+    height: auto;
+  }
+
+  .image-card img,
+  .overlay {
+    height: 200px;
+  }
+
+  .left-text h2 {
+    font-size: 22px;
+  }
+
+  .left-text p {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,57 @@
+.hostel-section {
+  width: 100%;
+  padding: 50px;
+  box-sizing: border-box;
+  background-color:rgb(187, 4, 101) ;
+}
+
+/* 🔹 IMAGES IN ROW */
+.hostel-images {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.hostel-images img {
+  width: 30%;         /* 3 images fit in one row */
+  border-radius: 12px;
+}
+
+/* 🔹 TEXT BELOW */
+.hostel-text {
+  text-align: center;
+}
+
+.hostel-text h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+color: white;
+}
+
+.hostel-text p {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.6;
+  color: white;
+  margin-bottom: 10px;
+}
+/* 📱 MOBILE FIX */
+@media (max-width: 768px) {
+  .hostel-images {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hostel-images img {
+    width: 90%;
+  }
+
+  .hostel-text h2 {
+    font-size: 20px;
+  }
+
+  .hostel-text p {
+    font-size: 14px;
+  }
+}
